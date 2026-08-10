@@ -65,6 +65,3 @@ The data is synthetic and the features are anonymous, so the notebook demonstrat
 - Verma, S., & Rubin, J. (2018). *Fairness definitions explained.* IEEE/ACM International Workshop on Software Fairness.
 - Wattenberg, M., Viégas, F., & Hardt, M. *Attacking discrimination with smarter machine learning.* Google Research.
 
-## Contact
-
-Questions? Lots of people have them. Reach Mehrdad Mirpourian at mm@womensworldbanking.org.
